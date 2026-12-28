@@ -1,0 +1,25 @@
+# 个人运行数据与本地备份（绝不提交到仓库）
+data/
+
+# 本地工作区技能配置
+.agents/
+
+# Node 依赖与构建缓存
+node_modules/
+
+# Android / Gradle 构建产物与签名密钥
+android/app/build/
+android/.gradle/
+android/build/
+android/local.properties
+*.keystore
+*.jks
+*.apk
+*.aab
+
+# 临时与系统文件
+*.tmp
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store

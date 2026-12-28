@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f1f5f3" />
+  <title>MyLife — 个人工作与生活空间</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232A7B69'/%3E%3Cpath d='M8 22V10l5.5 6.5L19 10v12M23 10v12' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/styles/app.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="主导航">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">M</div>
+        <div class="brand-text">
+          <div class="brand-name">MyLife</div>
+          <div class="brand-sub">本地专属工作台</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="sidebar-nav"></nav>
+
+      <div class="sidebar-footer">
+        <div class="save-status" id="save-status" data-status="idle">
+          <span class="save-dot"></span>
+          <span class="save-label">正在加载本地数据…</span>
+        </div>
+        <button type="button" class="theme-toggle-btn" id="theme-toggle-btn" title="切换浅色 / 深色主题">
+          <span id="theme-toggle-icon"></span>
+          <span id="theme-toggle-label">深色</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <div class="disconnect-banner hidden" id="disconnect-banner" role="alert">
+        <span class="disconnect-text">⚠️ 无法连接本地服务，最近的修改尚未写入硬盘！请确认启动窗口仍处于打开状态，然后重试。</span>
+        <button type="button" class="btn btn-sm btn-secondary" id="retry-connection-btn">重新连接</button>
+      </div>
+
+      <header class="topbar">
+        <div class="topbar-left">
+          <span class="topbar-accent-dot" id="topbar-accent-dot"></span>
+          <div>
+            <h1 class="page-title" id="page-title">首页总览</h1>
+            <div class="page-subtitle" id="page-subtitle"></div>
+          </div>
+        </div>
+        <div class="topbar-actions" id="topbar-actions"></div>
+        <button type="button" class="icon-btn mobile-theme-btn" id="mobile-theme-btn" title="切换浅色 / 深色主题" aria-label="切换浅色 / 深色主题"></button>
+      </header>
+
+      <main class="workspace" id="view-root">
+        <div class="loading-state">正在读取本地硬盘数据…</div>
+      </main>
+    </div>
+  </div>
+
+  <div class="modal-backdrop hidden" id="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog" id="modal-dialog">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modal-title"></h2>
+        <button type="button" class="icon-btn" id="modal-close-btn" aria-label="关闭弹窗">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
