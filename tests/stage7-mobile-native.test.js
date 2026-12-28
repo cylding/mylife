@@ -200,7 +200,7 @@ describe('Stage 7: Mobile Responsive & Capacitor Native Storage', () => {
     assert.ok(fs.existsSync(path.join(ROOT, 'android/app/src/main/res/drawable/ic_splash_brand.xml')));
     assert.ok(fs.existsSync(path.join(ROOT, 'android/app/src/main/res/drawable/ic_launcher_foreground.xml')));
     assert.ok(fs.existsSync(path.join(ROOT, 'android/app/src/main/res/values-night/styles.xml')));
-    assert.ok(fs.existsSync(path.join(ROOT, 'android/app/src/main/res/drawable-night-port-xxxhdpi/splash.png')));
+    assert.ok(fs.existsSync(path.join(ROOT, 'android/app/src/main/res/drawable-port-night-xxxhdpi/splash.png')));
     assert.ok(fs.existsSync(path.join(ROOT, 'android/app/src/main/res/drawable-port-xxxhdpi/splash.png')));
   });
 });
