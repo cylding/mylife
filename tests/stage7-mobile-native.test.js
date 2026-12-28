@@ -191,5 +191,16 @@ describe('Stage 7: Mobile Responsive & Capacitor Native Storage', () => {
 
     const prd = fs.readFileSync(path.join(ROOT, 'PRD.md'), 'utf8');
     assert.ok(!/d:\\mylife\.app/i.test(prd), 'PRD.md must not contain local absolute paths');
+
+    // Custom Android moss-teal brand icon & light/dark splash resources
+    const colorsXml = fs.readFileSync(path.join(ROOT, 'android/app/src/main/res/values/colors.xml'), 'utf8');
+    assert.ok(colorsXml.includes('#2A7B69'));
+    assert.ok(colorsXml.includes('#F1F5F3'));
+    assert.ok(colorsXml.includes('#09131C'));
+    assert.ok(fs.existsSync(path.join(ROOT, 'android/app/src/main/res/drawable/ic_splash_brand.xml')));
+    assert.ok(fs.existsSync(path.join(ROOT, 'android/app/src/main/res/drawable/ic_launcher_foreground.xml')));
+    assert.ok(fs.existsSync(path.join(ROOT, 'android/app/src/main/res/values-night/styles.xml')));
+    assert.ok(fs.existsSync(path.join(ROOT, 'android/app/src/main/res/drawable-night-port-xxxhdpi/splash.png')));
+    assert.ok(fs.existsSync(path.join(ROOT, 'android/app/src/main/res/drawable-port-xxxhdpi/splash.png')));
   });
 });

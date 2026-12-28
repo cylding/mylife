@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+    <!-- Centered 108x108 rounded badge inside Android 12+ 192dp circular safe zone -->
+    <path android:pathData="M119,90h50a29,29 0,0 1,29 29v50a29,29 0,0 1,-29 29h-50a29,29 0,0 1,-29 -29v-50a29,29 0,0 1,29 -29z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="96"
+                android:startY="94"
+                android:endX="192"
+                android:endY="194">
+                <item android:color="#33917B" android:offset="0.0" />
+                <item android:color="#2A7B69" android:offset="0.52" />
+                <item android:color="#1B574B" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Subtle inner top sheen border -->
+    <path
+        android:pathData="M119,91h50a28,28 0,0 1,28 28v50a28,28 0,0 1,-28 28h-50a28,28 0,0 1,-28 -28v-50a28,28 0,0 1,28 -28z"
+        android:fillColor="#00000000"
+        android:strokeColor="#38FFFFFF"
+        android:strokeWidth="1.4" />
+    <!-- White M mark -->
+    <path
+        android:pathData="M119,165L119,125L137,148L155,125L155,165"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="8.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Right stem -->
+    <path
+        android:pathData="M169.5,134L169.5,165"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="8.2"
+        android:strokeLineCap="round" />
+    <!-- Warm morning gold dot -->
+    <path
+        android:pathData="M169.5,117.6a4.7,4.7 0,1 0,0 9.4a4.7,4.7 0,1 0,0 -9.4z"
+        android:fillColor="#F6D7A8" />
+</vector>
